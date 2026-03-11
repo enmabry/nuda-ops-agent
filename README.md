@@ -1,6 +1,14 @@
 # Agente de Inteligencia Operativa para el sector conservero
 
+> **Estado**: En pruebas de automatización con n8n
+
 Este proyecto automatiza la gestión operativa de una empresa conservera española mediante agentes de IA y herramientas de integración (n8n).
+
+![Prototipo n8n](img/Gemini_Generated_Image_n8xyrpn8xyrpn8xy.png)
+
+## Pruebas de Automatización n8n
+
+Actualmente estamos en fase de pruebas desarrollando workflows en n8n para automatizar procesos. Los workflows se almacenan en formato JSON para facilitar su importación/exportación y mantener un respaldo.
 
 ## Estructura del Proyecto
 
